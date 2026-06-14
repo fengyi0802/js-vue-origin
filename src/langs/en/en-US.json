@@ -1,0 +1,30 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "contact": "Contact"
+  },
+  "homepage": {
+    "title": "Welcome to Our Official Website",
+    "subtitle": "Innovative Solutions for Your Business"
+  },
+  "geocoder": {
+    "search": "Search"
+  },
+  "cesiumion": {
+    "title": "JOU Argo Data Service Plat"
+  },
+  "argotrajectory": {
+    "name": "Cycle Name",
+    "lon": "Longitude",
+    "lat": "Latitude",
+    "date": "Date"
+  },
+  "mouseposition": {
+    "name": "MousePosition",
+    "lon": "lon",
+    "lat": "lat",
+    "height": "height"
+  }
+}

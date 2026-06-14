@@ -1,0 +1,30 @@
+{
+  "header": {
+    "home": "首页",
+    "about": "关于我们",
+    "products": "产品中心",
+    "contact": "联系我们"
+  },
+  "homepage": {
+    "title": "欢迎访问我们的官方网站",
+    "subtitle": "为您提供创新的解决方案"
+  },
+  "geocoder": {
+    "search": "查询"
+  },
+  "cesiumion": {
+    "title": "江苏海洋大学Argo数据服务平台"
+  },
+  "argotrajectory": {
+    "name": "名称",
+    "lon": "经度",
+    "lat": "纬度",
+    "date": "日期"
+  },
+  "mouseposition": {
+    "name": "鼠标位置",
+    "lon": "经度",
+    "lat": "纬度",
+    "height": "高程"
+  }
+}
